@@ -12,3 +12,4 @@ results_before_cleanup/
 *.wav
 *.npy
 *.keras
+*.pyc

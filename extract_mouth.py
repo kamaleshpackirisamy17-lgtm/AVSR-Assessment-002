@@ -125,3 +125,7 @@ if found:
     print("Mouth extraction completed!")
 else:
     print("No mouth region detected.")
+
+
+ #open results/mouth_roi.png
+ 

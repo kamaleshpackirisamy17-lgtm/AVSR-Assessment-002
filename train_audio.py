@@ -7,7 +7,8 @@ import numpy as np
 import tensorflow as tf
 import matplotlib.pyplot as plt
 
-from tensorflow.keras import layers, models
+layers = tf.keras.layers
+models = tf.keras.models
 
 from sklearn.metrics import (
     accuracy_score,
