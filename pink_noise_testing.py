@@ -326,7 +326,7 @@ for snr in SNR_LEVELS:
 
 # Save average results
 with open(
-    result_dir / "noise_results.csv",
+    result_dir / "pink_noise_results.csv",
     "w",
     newline=""
 ) as file:
@@ -341,7 +341,7 @@ with open(
 
 # Save individual experiment results
 with open(
-    result_dir / "noise_trials.csv",
+    result_dir / "pink_noise_trials.csv",
     "w",
     newline=""
 ) as file:
