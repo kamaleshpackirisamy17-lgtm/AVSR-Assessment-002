@@ -1,4 +1,4 @@
-#Audio-viusal Speach Recognition
+#Audio-viusal Speech Recognition
 # AVSR-Assessment-002
 Speaker-dependent Audio-Visual Speech Recognition in Clean and Noisy Conditions.
 # Project Overview
@@ -7,7 +7,7 @@ Speaker-dependent Audio-Visual Speech Recognition in Clean and Noisy Conditions.
 # Pre-requirements
    Python 3.14.6 (the project was shown running Python 3.14.6)
    VS code or terminal,
-   FFmpeg, Mediapipe face landmarker, "requirements.text"
+   FFmpeg, Mediapipe face landmarker, "requirements.txt."
 
 Check Python:
 
