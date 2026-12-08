@@ -5,3 +5,10 @@ __pychache__/
 data/
 .env
 models/.
+features/
+results_before_cleanup/
+*.mp4
+*.mov
+*.wav
+*.npy
+*.keras
