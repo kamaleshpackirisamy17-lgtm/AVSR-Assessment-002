@@ -13,3 +13,4 @@ results_before_cleanup/
 *.npy
 *.keras
 *.pyc
+results/mouth_roi.png
