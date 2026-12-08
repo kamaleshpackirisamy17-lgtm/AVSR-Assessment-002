@@ -1,0 +1,11 @@
+{
+    "total_samples": 387,
+    "training_samples": 270,
+    "validation_samples": 58,
+    "testing_samples": 59,
+    "videos_checked": 387,
+    "duplicate_video_groups": 0,
+    "issues": [],
+    "missing_files": [],
+    "status": "NO EXACT LEAKAGE DETECTED"
+}
