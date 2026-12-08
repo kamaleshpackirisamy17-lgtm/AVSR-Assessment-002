@@ -1,0 +1,12 @@
+{
+    "model": "Visual-only CNN",
+    "training_samples": 270,
+    "validation_samples": 58,
+    "testing_samples": 59,
+    "features_per_frame": 67,
+    "target_frames": 60,
+    "epochs_completed": 25,
+    "test_accuracy": 0.9830508474576272,
+    "test_loss": 0.08776099234819412,
+    "training_time_seconds": 1.4000574160018004
+}

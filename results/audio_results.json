@@ -1,0 +1,12 @@
+{
+    "model": "Audio-only CNN",
+    "training_samples": 270,
+    "validation_samples": 58,
+    "testing_samples": 59,
+    "features_per_frame": 13,
+    "target_frames": 60,
+    "epochs_completed": 48,
+    "test_accuracy": 0.9830508474576272,
+    "test_loss": 0.04618019238114357,
+    "training_time_seconds": 1.991596040999866
+}

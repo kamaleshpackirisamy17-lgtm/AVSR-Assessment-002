@@ -1,0 +1,12 @@
+{
+    "fusion_method": "Weighted Late Fusion",
+    "audio_weight": 0.5,
+    "visual_weight": 0.5,
+    "validation_accuracy": 1.0,
+    "testing_samples": 59,
+    "audio_accuracy": 0.9830508474576272,
+    "visual_accuracy": 0.9830508474576272,
+    "fusion_accuracy": 1.0,
+    "fusion_correct": 59,
+    "fusion_incorrect": 0
+}
