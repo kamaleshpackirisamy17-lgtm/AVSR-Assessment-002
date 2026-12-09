@@ -34,7 +34,7 @@ python3 --version
  MediaPipe (mouth ROI cropping only)
 
 # Run
-1. place the visual/dataset folder inside the Documents directory.
+1.place the visual/dataset folder inside the Documents directory.
 
 2.Prepare the dataset and train the CNN models
 
