@@ -90,4 +90,4 @@ The system recognises only the 20 trained names.
 Recoganition depends on recording qulity, lighting and background noise.
 Continuous real time recognition is not included.
 Exact duplicate checking does not detect every possible type of data leakage.
-Generative AI was used for coding assistance,debugging and learning support. Further details are recorded in the AI usage declaration.
+Generative AI was used for coding assistance,debugging and learning support.
